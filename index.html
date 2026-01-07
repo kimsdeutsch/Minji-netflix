@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - 현재 상영 중인 영화</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">NETFLIX</h1>
+            <nav class="nav">
+                <a href="#" class="nav-link active">홈</a>
+                <a href="#" class="nav-link">시리즈</a>
+                <a href="#" class="nav-link">영화</a>
+                <a href="#" class="nav-link">NEW! 요즘 대세 콘텐츠</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero-section">
+            <h2 class="section-title">현재 상영 중인 영화</h2>
+            <div id="movies-container" class="movies-row">
+                <!-- 영화 카드들이 여기에 동적으로 추가됩니다 -->
+            </div>
+            <div class="pagination-container">
+                <div class="pagination">
+                    <button id="prev-btn" class="pagination-btn" disabled>이전</button>
+                    <div id="page-numbers" class="page-numbers">
+                        <!-- 페이지 번호들이 여기에 동적으로 추가됩니다 -->
+                    </div>
+                    <button id="next-btn" class="pagination-btn">다음</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Netflix Clone. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
